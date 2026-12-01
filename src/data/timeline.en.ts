@@ -96,7 +96,7 @@ export const timelineEn: Record<string, TimelineTranslation> = {
     title: 'BRAVE.courses training, autumn 2026',
     summary: 'The goal of these courses is to learn and find practical ways to use AI in my day-to-day work.',
     tools: [],
-    itemTitles: ['10xDevs 4.0', 'MEGA.dev', 'AI Product Heroes 3', 'AI Tech Leaders', 'AI_Sales 2', 'AI_Marketers 3'],
+    itemTitles: ['10xDevs 4.0', 'MEGA.dev', 'AI Tech Leaders', 'AI Product Heroes 3', 'AI_Sales 2', 'AI_Marketers 3'],
   },
   'brave-wiosna-2026': {
     title: 'BRAVE.courses training, spring 2026',
