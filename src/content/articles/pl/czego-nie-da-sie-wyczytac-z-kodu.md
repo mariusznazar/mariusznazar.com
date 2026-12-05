@@ -7,7 +7,7 @@ summary: "Praca z agentami AI zostawia po sobie stos specyfikacji i opisów zada
 topic: Praca z AI
 order: 6
 published: 2026-10-25
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 
 ## Wiedza, która ląduje w archiwum
@@ -54,6 +54,8 @@ second kind of chest and an exception everywhere it is read.
 
 </details>
 
+Wpis w pliku: [foundations/decisions.md](https://github.com/mariusznazar/loop2/blob/main/foundations/decisions.md#d-50--whose-is-the-chest)
+
 **Reguły (niezmienniki).** Reguła to zdanie o produkcie, które ma być zawsze prawdziwe. Przy każdej jest zapisane, jak ją sprawdzić: testem, jeśli da się go łatwo napisać, a jeśli nie - przeglądem każdej zmiany przez innego agenta niż ten, który ją zrobił. To, czy reguła jest spełniona, pokazuje uruchomiony test, a nie status wpisany ręcznie. Reguła wskazuje też decyzję, z której wynika, i fakty, od których zależy.
 
 <details>
@@ -73,6 +75,8 @@ game minute by game minute, when they receive the same real-time inputs.
 ```
 
 </details>
+
+Wpis w pliku: [foundations/invariants.md](https://github.com/mariusznazar/loop2/blob/main/foundations/invariants.md#map-run-repeatability)
 
 **Mapa części.** Mapa dzieli produkt na części. Przy każdej jest jedno zdanie o tym, za co odpowiada, lista jej plików i to, z których innych części może korzystać. Część, która przyjmuje coś spoza produktu - dane z sieci, klucze, pliki od użytkownika - ma to zaznaczone, a zmiana w tych plikach dostaje przegląd nastawiony na złośliwe dane. Mapa mówi, jak ma być, a nie tylko jak jest, bo z kodu da się odczytać, która część korzysta z której, ale nie to, czy jej wolno.
 
@@ -107,6 +111,8 @@ The part is the account and save server: it serves the built game, handles the H
 
 </details>
 
+Wpis w pliku: [foundations/part_map.md](https://github.com/mariusznazar/loop2/blob/main/foundations/part_map.md#account-server)
+
 **Słownik.** Słownik zbiera słowa, które w produkcie znaczą co innego, niż przyjąłby ktoś znający branżę. Oprócz definicji każde hasło ma pole „Not” ze znaczeniami, z którymi łatwo je pomylić. Kto zmienia definicję, sprawdza w tej samej zmianie wszystkie teksty, w których to słowo pada, i poprawia te, w których zmienił się sens.
 
 <details>
@@ -123,6 +129,8 @@ game's running instance.
 
 </details>
 
+Wpis w pliku: [foundations/glossary.md](https://github.com/mariusznazar/loop2/blob/main/foundations/glossary.md#deployment)
+
 **Fakty o środowisku.** Fakt to prawda o świecie wokół produktu: o platformie, licencjach, zachowaniu narzędzi. Każdy fakt ma źródło - dosłowny cytat i datę, kiedy go przeczytano - a pamięć modelu źródłem nie jest. Fakt nie mówi nic o samym produkcie, bo wtedy byłby regułą.
 
 <details>
@@ -137,6 +145,8 @@ A Node.js `net` server told to listen on port 0 gets from the operating system a
 ```
 
 </details>
+
+Wpis w pliku: [foundations/environment_facts.md](https://github.com/mariusznazar/loop2/blob/main/foundations/environment_facts.md#node-listen-port-zero)
 
 ## Dlaczego akurat pięć
 
@@ -171,4 +181,4 @@ To dopiero początek i jestem przekonany, że da się ten koszt obniżyć, zacho
 
 Jeśli chcesz spróbować, zacznij od jednego elementu - decyzji. Przy następnym wyborze, który zrobisz razem z agentem, zapisz obok samego wyboru, dlaczego go zrobiłeś i jakie opcje odpadły, i trzymaj ten zapis w repozytorium obok kodu.
 
-*Zaktualizowano 20 listopada 2026: liczby wpisów w fundamencie, przykładowe wpisy, koszty zadań oraz linki do gry i repozytorium the-way.*
+*Zaktualizowano 20 listopada 2026: liczby wpisów w fundamencie, przykładowe wpisy, koszty zadań oraz linki do gry i repozytorium the-way. 5 grudnia 2026: linki do plików fundamentu gry pod przykładowymi wpisami.*
