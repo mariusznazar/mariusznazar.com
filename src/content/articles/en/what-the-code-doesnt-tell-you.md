@@ -7,7 +7,7 @@ summary: "Working with AI agents leaves behind a pile of specs and task descript
 topic: Working with AI
 order: 6
 published: 2026-10-25
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 
 ## Knowledge that ends up in the archive
@@ -54,6 +54,8 @@ second kind of chest and an exception everywhere it is read.
 
 </details>
 
+Entry in the file: [foundations/decisions.md](https://github.com/mariusznazar/loop2/blob/main/foundations/decisions.md#d-50--whose-is-the-chest)
+
 **Rules (invariants).** A rule is a sentence about the product that must always be true. Each one says how to check it: with a test, if one is easy to write, and if not, with a review of every change by an agent other than the one who made it. Whether a rule holds is shown by a test run, not by a status typed in by hand. A rule also points to the decision it follows from and the facts it depends on.
 
 <details>
@@ -73,6 +75,8 @@ game minute by game minute, when they receive the same real-time inputs.
 ```
 
 </details>
+
+Entry in the file: [foundations/invariants.md](https://github.com/mariusznazar/loop2/blob/main/foundations/invariants.md#map-run-repeatability)
 
 **Part map.** The map divides the product into parts. Each part has one sentence about what it's responsible for, a list of its files and which other parts it may use. A part that takes in something from outside the product (data from the network, keys, files from the user) has that marked, and a change to those files gets a review aimed at malicious data. The map says how things should be, not just how they are, because the code shows which part uses which, but not whether it's allowed to.
 
@@ -107,6 +111,8 @@ The part is the account and save server: it serves the built game, handles the H
 
 </details>
 
+Entry in the file: [foundations/part_map.md](https://github.com/mariusznazar/loop2/blob/main/foundations/part_map.md#account-server)
+
 **Glossary.** The glossary collects words that mean something different in the product from what someone who knows the field would assume. Besides the definition, each entry has a "Not" field with the meanings it's easy to confuse it with. Whoever changes a definition checks, in the same change, every text where the word appears and fixes those whose meaning has shifted.
 
 <details>
@@ -123,6 +129,8 @@ game's running instance.
 
 </details>
 
+Entry in the file: [foundations/glossary.md](https://github.com/mariusznazar/loop2/blob/main/foundations/glossary.md#deployment)
+
 **Environment facts.** A fact is a truth about the world around the product: about the platform, licenses, how tools behave. Every fact has a source, a verbatim quote and the date it was read, and a model's memory isn't a source. A fact says nothing about the product itself, because then it would be a rule.
 
 <details>
@@ -137,6 +145,8 @@ A Node.js `net` server told to listen on port 0 gets from the operating system a
 ```
 
 </details>
+
+Entry in the file: [foundations/environment_facts.md](https://github.com/mariusznazar/loop2/blob/main/foundations/environment_facts.md#node-listen-port-zero)
 
 ## Why exactly five
 
@@ -171,4 +181,4 @@ This is only the beginning, and I'm convinced the cost can be brought down while
 
 If you want to try it, start with one element: decisions. The next time you make a choice together with an agent, write down next to the choice itself why you made it and which options were dropped, and keep that record in the repository next to the code.
 
-*Updated on November 20, 2026: the entry counts of the foundation, the sample entries, the task costs, and links to the game and the the-way repository.*
+*Updated on November 20, 2026: the entry counts of the foundation, the sample entries, the task costs, and links to the game and the the-way repository. December 5, 2026: links to the game's foundation files under the sample entries.*
